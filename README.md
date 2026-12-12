@@ -7,8 +7,7 @@ Python simulation of pincode lock system used in some lockers:
 3. Program deletes used pincode after unlocking.
 
 ## Screenshot
-<img width="550" height="364" alt="kuva" src="https://github.com/user-attachments/assets/257bec0a-b6b4-4227-ab4e-7d09232fc2af" />
-
+![lock in use](Screenshots/lock_screenshot.png)
 
 ## How to run:
 ### Requirements: Python, code editor
